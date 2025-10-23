@@ -1,0 +1,194 @@
+
+body{
+    background-color: #fff;
+    overflow: hidden;
+}
+a{
+    text-decoration: none;
+}
+a:hover{
+    text-decoration: underline;
+    
+}
+.hero-sec{
+    display: flex;
+    height: 100vh;
+
+} 
+.left-side{
+    padding: 30px 40px;
+    height: 60%;
+    width: 50%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+
+
+
+.hero-logo{
+    max-width: 70%;
+    vertical-align: middle;
+    border: 0;
+    margin: 25px;
+    margin-top: 30%;
+    margin-bottom: 35px;
+    padding: 25px 0px 5px 45px;
+   
+} 
+
+.user{color: #444;
+    font-size: 18px;
+    margin-top: 0;
+    font-weight: 400;
+    margin-bottom: 15px;
+    font-family: sans-serif;
+
+}
+
+.login-form {
+    position: relative;
+    padding: 25px, 30px 25px 25px ;
+    border-radius: 4px;
+    display: block;
+    width: 100%;
+    margin: 5px;
+    align-items: center;
+    gap: 20px;
+}
+.input-box {
+    font-family: 'Roboto', sans-serif;
+    font-size: 16px;
+    font-weight: 300;
+    font: inherit;
+    color: #888;
+    height: 50px;
+    position: relative;
+    margin-bottom: 3px;
+    width: 360px;
+    margin-top: 10px;
+
+}
+.input-box input{
+    width: 100%;
+    height: 40px;
+    padding-left: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 16px;
+    outline: none;
+    box-shadow: 4px 2px 8px  rgba(17, 18, 17, 0.2);
+   
+}
+
+.input-box input:focus {
+    outline: 1px solid green;
+}
+
+.input-box .fa-envelope, .fa-lock  {
+    position: absolute;
+    right: -2%;
+    top: 20%;
+    font-size: 18px;
+    cursor: text;
+}
+
+
+.right-side{
+    width: 100%;
+    height: 100vh;
+    object-fit: center;
+    flex: 90%;
+}
+
+
+.right-side img{
+    width: 100%;
+    height: 100%;
+}
+
+.btn-box {
+    width: 380px;
+}
+
+.btn{
+    cursor: pointer;
+    background-color:#35aa47;
+    padding: 15px;
+    width: 100%;
+    border-radius: 5px;
+    border: none;
+    font-size: 16px;
+    font-weight: 400;
+    color: #fff;
+    font: inherit;
+    margin-top: 10px;
+}
+.btn:hover{
+    background-color: #424242;
+    
+   
+}
+.forgot-password {
+    display: inline-block;
+    margin-top: 12px;
+    color:  #444;
+    font-size: 12px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    font-weight: 500;
+    margin-top: 5px;
+    font-family: Roboto, sans-serif;
+}
+.forgot-password :hover {
+    cursor: pointer;
+}
+
+@media (max-width: 775px) {
+    .hero-sec{
+        flex-direction: column;
+    }
+
+    .hero-logo{
+        padding: 25px 5px 0 45px;
+        margin: 0%;
+    }
+
+    .left-side {
+        padding: 0;
+    }
+
+    .user {
+        padding-left: 10px;
+    }
+
+    .left-side, .right-side{
+        width: 100%;
+        height: auto;
+    }
+
+    .right-side img{ 
+        width: 100vw;
+        height: 100vh;
+    }
+
+    .right-side {
+        background-image: url("https://appclick.ng/portal/uploads/school_content/login_image/1690229717-162752723964bedbd546018!Stay-Ahead-in-the-Coding-World-with-These-Programming-Laptop-2.jpg");
+        background-repeat: no-repeat;
+        height: 100vh;
+        background-size: cover;
+        background-position: center;
+    }
+.input-box, .btn-box{
+    width: 90%;
+    
+}
+
+    
+    .login-form {
+        padding: 10px;
+        margin: 0;
+    }
+}
